@@ -51,7 +51,7 @@ Many serious daters do not think Tinder is the best app for finding relationship
 
 ## First concept idea
 We know that we have to slow down the user in making the choice to become more selective and who the user might be more important than what they look like. I noticed that the user's photo is prominent in every app and shown right away. A first idea is to show this at the end of the profile.
-
+![first-concept-idea](https://github.com/Bjornborgie/Project-tech/blob/master/img/B8C37F58-56A4-4BAA-AB3B-4758372317EC.jpg)
 
 
 
