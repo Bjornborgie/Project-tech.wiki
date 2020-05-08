@@ -1,3 +1,3 @@
-project tech
+Front-end
 Front-end
 Back-end
