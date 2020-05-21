@@ -10,9 +10,11 @@
 * Front-end
 * * Assignment week-1
 * * Assignment week-2
+* * Progressive enhancement
 * * Code plan
 * * Research Loops
 * * Research Higher order functions
+
 
 * Back-end
 * * Templating research
