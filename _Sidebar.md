@@ -1,5 +1,5 @@
 * Project tech
-* * UX Research
+* * [UX Research](https://github.com/Bjornborgie/Project-tech/wiki/UX-Research)
 * * Benchmarks
 * * Style Guide and branding research
 * * Job-story
