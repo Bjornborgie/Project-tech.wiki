@@ -1,3 +1,18 @@
+* Project tech
+* * UX Research
+* * Benchmarks
+* * Style Guide and branding research
+* * Job-story
+* * HTML breakdown wireframes
+* * Wireflow
+
+
 * Front-end
-* Front-end
+* * Assignment week-1
+* * Assignment week-2
+* * Code plan
+* * Research Loops
+* * Research Higher order functions
+
 * Back-end
+* * Templating research
