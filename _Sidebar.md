@@ -10,7 +10,7 @@
 * Front-end
 * * Assignment week-1
 * * Assignment week-2
-* * Progressive enhancement
+* * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki)
 * * Code plan
 * * Research Loops
 * * Research Higher order functions
