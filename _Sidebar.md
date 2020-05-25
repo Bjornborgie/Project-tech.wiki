@@ -1,6 +1,6 @@
 * Project tech
 * * [UX Research](https://github.com/Bjornborgie/Project-tech/wiki/UX-Research)
-* * Benchmarks
+* * [Benchmarks](https://github.com/Bjornborgie/Project-tech/wiki/Benchmark)
 * * Style Guide and branding research
 * * [Job-story](https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie)
 * * HTML breakdown wireframes
