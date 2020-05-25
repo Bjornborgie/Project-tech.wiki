@@ -5,6 +5,7 @@
 * * Job-story
 * * HTML breakdown wireframes
 * * Wireflow
+* * [Linting](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
 
 
 * Front-end
