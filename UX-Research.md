@@ -15,11 +15,11 @@ I started my research by listening to the podcast wireframe from Adobe, in the e
 ## First brainstorm
 The problem I mainly want to focus on during this research is how I can achieve higher quality matches. I also did a brainstorm immediately after the podcast for possible solutions.
 
-![brainstorm](https://github.com/Bjornborgie/Project-tech/blob/master/img/brainstorm.png)
 
+![Brainstorm](https://user-images.githubusercontent.com/63642277/82837509-8d08ca00-9ec9-11ea-89b1-d51029354d00.png)
 
 ## Desk research
-After this I focused on how people fall in love. It has been shown that people fall in love with each other faster when they have comparisons, such as living in the same neighborhood, practicing the same sport, similar level of intelligence or social background. (Alexander, 2020)
+After this I focused on how people fall in love. It has been shown that people fall in love with each other faster when they have comparisons, such as living in the same neighborhood, practicing the same sport, similar level of intelligence, or social background. (Alexander, 2020)
 
 
 To fall in love, people also have to go through a lust phase, people find it difficult to distinguish between lust and love. This is also an important reason that many relationships go out within a few months, the lust phase is over and should go to the love phase, but this does not happen. (Greenberg, 2016) The lust phase is triggered by appearance, to enter the love phase, the inner is also important. (Orloff M.D., 2011)
