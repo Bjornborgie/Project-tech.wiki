@@ -2,7 +2,7 @@
 * * [UX Research](https://github.com/Bjornborgie/Project-tech/wiki/UX-Research)
 * * Benchmarks
 * * Style Guide and branding research
-* * [https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie](Job story)
+* * [[Job-story](https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie)]
 * * HTML breakdown wireframes
 * * Wireflow
 * * [Linting](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
