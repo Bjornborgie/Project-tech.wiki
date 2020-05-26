@@ -1,4 +1,4 @@
-* Project tech
+* **Project tech**
 * * [UX Research](https://github.com/Bjornborgie/Project-tech/wiki/UX-Research)
 * * [Benchmarks](https://github.com/Bjornborgie/Project-tech/wiki/Benchmark)
 * * Style Guide and branding research
@@ -8,14 +8,12 @@
 * * [Linting](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
 
 
-* Front-end
+* **Front-end**
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
 * * [Assignment-week-2](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-2)
 * * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki)
 * * Code plan
 * * Research Loops
-* * Research Higher order functions
-
-
-* Back-end
+* * [research higher order functions + map, filter, reduce methods](https://github.com/Bjornborgie/Project-tech/wiki/Higher-order-functions--map,-filter,-reduce-research)
+* **Back-end**
 * * [Templating research](https://github.com/Bjornborgie/Project-tech/wiki/Templating-engine-research)
