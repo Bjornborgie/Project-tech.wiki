@@ -9,7 +9,7 @@ Linter is a tool that programmatically scans your code with the goal of finding 
 Linting works by static analyses that mean the software run through your code without executing it.
 
 
-### Code styles 
+### Code styles and linters
 
 Developers Have countless hours developers have discussed where to use brackets, use single or double quotes for a string and how many spaces you have to type. It doesn’t matter which option you chose as long it used consistently all over the code. When you use a code style consistent it will improve readability and it will reduce development time. Javascript is a more forgiving language than Java or Python, more things are accepted so code style is more urgent for JavaScript.  When you use the other code style than it is accepted the linter will give the user an error or a warning. (Meteor, 2018)
 
@@ -18,9 +18,9 @@ Developers Have countless hours developers have discussed where to use brackets,
 The most common linter in the field is ESlinter, it is used by many companies together with the Airbnb style guide (Meteor, 2018). Also a lot of used linters are JSHint and JSLint. The downside of these lines is that they are not much compatible in comparison with ESlint. (Gomakethings, 2018). ESlint comes with a default style guide, it is really basically made for developers who don’t care about style. Other frequently used style guides are the Airbnb style guide, Google-style guide, and a style guide called Standard. (“Linting ES2015+ — ESLint with StyleGuides: Google, Airbnb, Common”, 2018). Another frequently used package is prettier, it is a code style formatter, it enforces a style and reprinting it with its own set of rules. (NPM, 2020)
 
 
-### How can I integrate these tools
+### How can I integrate these tools and my choice
 
-A consistent code style is important, that’s why I want to use ESlint, I chose ESlint because of the freedom it provides. If I don’t like a set of rules inside the library I can easily change them. I was doubting between to use Standard.JS instead of ESlint. At first sight I liked standard because it is a linter, style guide, and code formatter all in one. But the downside about the standard is that I can’t change anything because of there philosophy that there are more important things to solve. I highly disagree about that because they are basically saying we decide which rules you have to follow (Standard.js, z.d.). I will go for the ESlint with the Airbnb style-guide, the Airbnb style-guide looks the most how I write JavaScript today and is really flexible in comparison with the Google style-guide. The Google style-guide lacks React support for example.
+A consistent code style is important, that’s why I want to use ESlint, I chose ESlint because of the freedom it provides. If I don’t like a set of rules inside the library I can easily change them. I was doubting between to use Standard.JS instead of ESlint. At first sight I liked standard because it is a linter, style guide, and code formatter all in one. But the downside about the standard is that I can’t change anything because of there philosophy that there are more important things to solve. I highly disagree about that because they are basically saying we decide which rules you have to follow (Standard.js, z.d.). I will go for the ESlint with the Airbnb style-guide, the Airbnb style-guide looks the most how I write JavaScript today and is really flexible in comparison with the Google style-guide. The Google style-guide lacks React support for example and if I choose to built another project in React it would not be possible with the Google style guide. I think you don't choose a style guide for one individual project, but for all your projects.
 
 
 
