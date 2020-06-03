@@ -1,1 +1,1 @@
-![Style guide](https://github.com/Bjornborgie/Project-tech/issues/11)
+![Style guide](https://user-images.githubusercontent.com/63642277/83619504-416eb400-a58c-11ea-8ff8-bd2f14647830.jpg)
