@@ -1,7 +1,7 @@
 * **Project tech**
 * * [UX Research](https://github.com/Bjornborgie/Project-tech/wiki/UX-Research)
 * * [Benchmarks](https://github.com/Bjornborgie/Project-tech/wiki/Benchmark)
-* * Style Guide
+* * [Style guide](https://github.com/Bjornborgie/Project-tech/wiki/Style-Guide)
 * * [Job-story](https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie)
 * * [HTML breakdown and wireframes](https://github.com/Bjornborgie/Project-tech/wiki/HTML-breakdown---wireframes)
 * * Wireflow
