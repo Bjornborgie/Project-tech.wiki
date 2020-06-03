@@ -3,7 +3,8 @@
 * * [Benchmarks](https://github.com/Bjornborgie/Project-tech/wiki/Benchmark)
 * * Style Guide and branding research
 * * [Job-story](https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie)
-* * [HTML breakdown and wireframes](https://github.com/Bjornborgie/Project-tech/wiki/HTML-breakdown---wireframes)* * Wireflow
+* * [HTML breakdown and wireframes](https://github.com/Bjornborgie/Project-tech/wiki/HTML-breakdown---wireframes)
+* * Wireflow
 * * [Linting](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
 * * Research coding styles
 
