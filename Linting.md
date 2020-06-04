@@ -74,3 +74,4 @@ Standard.js. (z.d.). I-disagree-with-rule-x-can-you-change-it. Geraadpleegd op 
 
 Nice, B. (2019, 25 juli). What is a Programming Style Guide and why should you care. Geraadpleegd op 3 juli 2020, van https://medium.com/level-up-web/what-is-a-programming-style-guide-and-why-should-you-care-9019e51bb7ad
 
+Huang, Y. (2015, 12 september). Prevent bad git commits and pushes with Husky | Pentacode. Geraadpleegd op 4 mei 2020, van https://www.penta-code.com/prevent-bad-git-commits-and-pushes-with-husky/
