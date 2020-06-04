@@ -5,8 +5,8 @@
 * * [Job-story](https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie)
 * * [HTML breakdown and wireframes](https://github.com/Bjornborgie/Project-tech/wiki/HTML-breakdown---wireframes)
 * * [Wireflow](https://github.com/Bjornborgie/Project-tech/wiki/Wireflow)
-* * [Linting](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
-* * Research coding styles
+* * [Linting and coding styles](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
+
 
 
 * **Front-end**
