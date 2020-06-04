@@ -30,6 +30,9 @@ A good start is to explore the current landscape is so you don’t reinvent the 
 
 The most common linter in the field is ESlinter, it is used by many companies together with the Airbnb style guide (Meteor, 2018). Also a lot of used linters are JSHint and JSLint. The downside of these lines is that they are not much compatible in comparison with ESlint. (Gomakethings, 2018). ESlint comes with a default style guide, it is really basically made for developers who don’t care about style. Other frequently used style guides are the Airbnb style guide, Google-style guide, and a style guide called Standard. (“Linting ES2015+ — ESLint with StyleGuides: Google, Airbnb, Common”, 2018). Another frequently used package is prettier, it is a code style formatter, it enforces a style and reprinting it with its own set of rules. (NPM, 2020)
 
+### Husky
+
+When you are working in a team you have to prevent that bad code will be committed to your repo. Unfortunately, we see that a lot of developers don’t use their linter before they commit their work. A solution for this problem is the NPM package Husky. When you type in the command npm commit -m it will run Js hint first. If Js hint gives a warning the code won’t be published. I will remember this package if we gonna work in a team! (Huang, 2015)
 
 
 ### How can I integrate these tools and my choice
