@@ -9,6 +9,7 @@
 * * [NPM Packages](https://github.com/Bjornborgie/Project-tech/wiki/NPM-Packages)
 * * [Editors](https://github.com/Bjornborgie/Project-tech/wiki/Editors)
 * * [Static site](https://bjornborgie.github.io/project-tech-static/)
+* * [Extensions](https://github.com/Bjornborgie/Project-tech/wiki/Extensions)
 
 
 * **Front-end**
