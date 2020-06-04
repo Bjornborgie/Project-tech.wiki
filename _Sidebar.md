@@ -7,7 +7,7 @@
 * * [Wireflow](https://github.com/Bjornborgie/Project-tech/wiki/Wireflow)
 * * [Linting and coding styles](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
 * * [NPM Packages](https://github.com/Bjornborgie/Project-tech/wiki/NPM-Packages)
-* * Editors
+* * [Editors](https://github.com/Bjornborgie/Project-tech/wiki/Editors)
 
 * **Front-end**
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
