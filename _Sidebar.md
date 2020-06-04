@@ -9,6 +9,7 @@
 * * [NPM Packages](https://github.com/Bjornborgie/Project-tech/wiki/NPM-Packages)
 * * [Editors](https://github.com/Bjornborgie/Project-tech/wiki/Editors)
 
+
 * **Front-end**
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
 * * [Assignment-week-2](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-2)
@@ -18,3 +19,4 @@
 * * [research higher order functions + map, filter, reduce methods](https://github.com/Bjornborgie/Project-tech/wiki/Higher-order-functions--map,-filter,-reduce-research)
 * **Back-end**
 * * [Templating research](https://github.com/Bjornborgie/Project-tech/wiki/Templating-engine-research)
+* * [Static site](https://bjornborgie.github.io/project-tech-static/)
