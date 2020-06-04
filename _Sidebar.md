@@ -8,6 +8,7 @@
 * * [Linting and coding styles](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
 * * [NPM Packages](https://github.com/Bjornborgie/Project-tech/wiki/NPM-Packages)
 * * [Editors](https://github.com/Bjornborgie/Project-tech/wiki/Editors)
+* * [Static site](https://bjornborgie.github.io/project-tech-static/)
 
 
 * **Front-end**
@@ -19,4 +20,3 @@
 * * [research higher order functions + map, filter, reduce methods](https://github.com/Bjornborgie/Project-tech/wiki/Higher-order-functions--map,-filter,-reduce-research)
 * **Back-end**
 * * [Templating research](https://github.com/Bjornborgie/Project-tech/wiki/Templating-engine-research)
-* * [Static site](https://bjornborgie.github.io/project-tech-static/)
