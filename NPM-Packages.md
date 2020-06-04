@@ -60,11 +60,11 @@ Alternatives for Express are Koa and Hapi but Express is supported by the most m
 Couldn’t find a good alternative for express sessions when you use Express
 
 
-####MongoDB
+#### MongoDB
 An alternative for the MongoDB NoSQL is DynamoDB developed by Amazone. I chose MongoDB because of the database is structured in a JSON kind of way. DynamoDB uses tables and rows a since I know how to work with JSON kind of documents will it be a lot easier to work with. (educba, 2020)
 
 
-###Sources
+### Sources
 educba. (2020, 30 mei). MongoDB vs DynamoDB | 5 Best Most Successful Differences To Learn. Geraadpleegd op 4 juni 2020, van https://www.educba.com/mongodb-vs-dynamodb/
 
 
