@@ -10,6 +10,7 @@
 * * [Editors](https://github.com/Bjornborgie/Project-tech/wiki/Editors)
 * * [Static site](https://bjornborgie.github.io/project-tech-static/)
 * * [Extensions](https://github.com/Bjornborgie/Project-tech/wiki/Extensions)
+* * [Requirements list](https://github.com/Bjornborgie/Project-tech/wiki/Requirementlist)
 
 
 * **Front-end**
