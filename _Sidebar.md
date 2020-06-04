@@ -6,7 +6,7 @@
 * * [HTML breakdown and wireframes](https://github.com/Bjornborgie/Project-tech/wiki/HTML-breakdown---wireframes)
 * * [Wireflow](https://github.com/Bjornborgie/Project-tech/wiki/Wireflow)
 * * [Linting and coding styles](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
-
+* * [NPM Packages](https://github.com/Bjornborgie/Project-tech/wiki/NPM-Packages)
 
 
 * **Front-end**
