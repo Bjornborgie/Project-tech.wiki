@@ -6,7 +6,7 @@ NPM is a package manager for node, the nice thing about NPM is that you decide w
 
 In my individual assignment, I have used and researched some NPM Packages. these NPM packages are a source for my Node.JS application. The first package I encountered was Body Parser. Body parser is a package that helps me with my parsing the data from the form to my Node JS application. 
 
-####how to request some data from a form without body-parser:
+#### how to request some data from a form without body-parser:
 
 ```
 app.use(function( req, res, next ) {
@@ -26,7 +26,7 @@ app.use(function( req, res, next ) {
 
 
 
-####how to request some data from a from with body-parser:
+#### how to request some data from a from with body-parser:
 
 
 ```
@@ -40,28 +40,28 @@ function user(req, res) {
 
 as seen is the code with body parser a lot easier! 
 
-###The packages I use in my project:
+### The packages I use in my project:
 
-####body-parser 
-The only alternative I could find was to built this package custom, there Express even integrated it in its standard download (Martinin, 2015)
+#### body-parser 
+The only alternative I could find was to build this package custom, there Express even integrated it in its standard download (Martinin, 2015)
 
-####dotenv
-Alternative for dotenv is YNV but doting is the industrie standard. And as seen in the downloads is YNV far less populair. (NPM, 2019)
+#### dotenv
+The alternative for dotenv is YNV but doting is the industry standard. And as seen in the downloads is YNV far less popular. (NPM, 2019)
 
 
-####ejs
+#### ejs
 I describe this at another page
 
 
-####express 
-Alternatives for Express are Koa and Hapi but Express is supported by he most middleware is is the industrial standard.  (Heemely, 2017)
+#### express 
+Alternatives for Express are Koa and Hapi but Express is supported by the most middleware is the industrial standard.  (Heemely, 2017)
 
-####express-session
+#### express-session
 Couldn’t find a good alternative for express sessions when you use Express
 
 
 ####MongoDB
-An alternative for the Mongodb NOSQL is DynamoDB developed by Amazone. I chose MongoDB because of the database is structured in a JSON kind of way. DynamoDB uses table and rows an since I know how to work with JSON kind of documents will it be a lot easier to work with. (educba, 2020)
+An alternative for the MongoDB NoSQL is DynamoDB developed by Amazone. I chose MongoDB because of the database is structured in a JSON kind of way. DynamoDB uses tables and rows a since I know how to work with JSON kind of documents will it be a lot easier to work with. (educba, 2020)
 
 
 ###Sources
