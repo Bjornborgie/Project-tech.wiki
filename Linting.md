@@ -32,7 +32,7 @@ The most common linter in the field is ESlinter, it is used by many companies to
 
 ### Husky
 
-When you are working in a team you have to prevent that bad code will be committed to your repo. Unfortunately, we see that a lot of developers don’t use their linter before they commit their work. A solution for this problem is the NPM package Husky. When you type in the command npm commit -m it will run Js hint first. If Js hint gives a warning the code won’t be published. I will remember this package if we gonna work in a team! (Huang, 2015)
+When you are working in a team you have to prevent that bad code will be committed to your repo. Unfortunately, we see that a lot of developers don’t use their linter before they commit their work. A solution for this problem is the NPM package Husky. When you type in the command `npm commit -m` it will run Js hint first. If Js hint gives a warning the code won’t be published. I will remember this package if we gonna work in a team! (Huang, 2015)
 
 
 ### How can I integrate these tools and my choice
