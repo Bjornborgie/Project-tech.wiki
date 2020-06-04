@@ -3,11 +3,11 @@ Somebody in the class noticed the extension power mode and I really like it, Pow
 
 
 ### [Gitlens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
-Gittens is an extension where you directly can see who changed which line in the code. It gives insights into how the code evolved and it is fully customizable. (Tse, 2017)
+Gittens is an extension where you directly can see who changed which line in the code. It gives insights into how the code evolved and it is fully customizable. (Tse, 2017) I have not used this extension yet because I work alone at this moment but during the group assignment it's handy to see if you don't understand a part of the code who you have to ask.
 
 
 ### [Live server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) 
-People really like the live server of Brackets, because you see your changes right away without refresh. With this plugin, it’s possible to have this functionality in Visual Studio too and there is no need to change between editors when you want to code some HTML. (“Live Server - Visual Studio Marketplace”, 2017)
+People really like the live server of Brackets, because you see your changes right away without refresh. With this plugin, it’s possible to have this functionality in Visual Studio too and there is no need to change between editors when you want to code some HTML. So I decided to use this plugin first I didn't code HTML in  Visual Studio because there wasn't a live server. (“Live Server - Visual Studio Marketplace”, 2017)
 
 
 ### [ES6 code snippets](https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets)
@@ -16,7 +16,7 @@ I use this extension for a long time, Visual Studio comes with a built-in JS Int
 ### [Peacock](https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock)
 When I work I have always a lot of windows open, I had a few times that I worked in the wrong window. Peacock gives every window border a different color so it is easier to see the difference between the windows. (X-team, 2020)
 
-### My current them
+### My current theme
 
 ![Current them](https://user-images.githubusercontent.com/63642277/82726593-8d487000-9ce5-11ea-8a31-ab059882bb16.png)
 
