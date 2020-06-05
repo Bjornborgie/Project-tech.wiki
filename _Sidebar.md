@@ -5,7 +5,7 @@
 * * [Job-story](https://github.com/Bjornborgie/Project-tech/wiki/Jobstorie)
 * * [HTML breakdown and wireframes](https://github.com/Bjornborgie/Project-tech/wiki/HTML-breakdown---wireframes)
 * * [Wireflow](https://github.com/Bjornborgie/Project-tech/wiki/Wireflow)
-* * [Linting and coding styles](https://github.com/Bjornborgie/Project-tech/wiki/Linting)
+* * [Linting and coding styles](https://github.com/Bjornborgie/Project-tech/wiki/Linting-and-coding-styles)
 * * [NPM Packages](https://github.com/Bjornborgie/Project-tech/wiki/NPM-Packages)
 * * [Editors](https://github.com/Bjornborgie/Project-tech/wiki/Editors)
 * * [Static site](https://bjornborgie.github.io/project-tech-static/)
