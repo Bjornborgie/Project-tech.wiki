@@ -17,6 +17,8 @@
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
 * * [Assignment-week-2](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-2)
 * * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki)
+* * [Hoisting research](https://github.com/Bjornborgie/Project-tech/wiki/Hoisting-research)
+
 * * Code plan
 * * Research Loops
 * * [research higher order functions + map, filter, reduce methods](https://github.com/Bjornborgie/Project-tech/wiki/Higher-order-functions--map,-filter,-reduce-research)
