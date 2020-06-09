@@ -16,7 +16,7 @@
 * **Front-end**
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
 * * [Assignment-week-2](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-2)
-* * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki)
+* * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki/Progressive-enhancement)
 * * [Hoisting research](https://github.com/Bjornborgie/Project-tech/wiki/Hoisting-research)
 
 * * Code plan
