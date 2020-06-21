@@ -1,10 +1,10 @@
-Context is related to objects. It refers to the object to which the function belongs. When we talk about the context in JavaScript, it gets often referenced with the keyword this because this holds the value of context. Functions in JavaScript often run in a specific context and with the keyword this we have access to it. 
-By default the function runs within the object it sits in but this can be changed. When for example  a function in the global context and it runs and I console.log this I still get the value of the window object. 
+Context is related to objects. It refers to the object to which the function belongs. When we talk about the context in JavaScript, it gets often referenced with the keyword this because this holds the value of context. Functions in JavaScript often run in a specific context and with the keyword this we have access to it. (chisholm, 2018)By default the function runs within the object it sits in but this can be changed. When for example a function in the global context and it runs and I console.log this I still get the value of the window object. (LearnJS.org, z.d.) (MDN, 2020)
 
 `console.log(this);  //  Window {parent: Window, opener: null, top: Window, length: 0, frames: Window, …} `
+(LearnCode.academy, 2014, 03:15–05:21)
 
 
-By default the function runs within the object it sits in but this can be changed. When for example a function in the global context and it runs and I `console.log` this I still get the value of the window object because the function is created in the window object so a part of it.
+By default the function runs within the object it sits in but this can be changed. When for example a function in the global context and it runs and I `console.log` this I still get the value of the window object because the function is created in the window object so a part of it. (MDN, 2020)
 
 ```
 function foo() {
@@ -20,7 +20,7 @@ let a = 1;
 console.log(this.a); //1
 ```
 
-
+(LearnCode.academy, 2014, 03:15–05:21)
 
 
 ### Adding values and objects to the context
@@ -40,7 +40,7 @@ console.log(this.johnsroom.table); // Cannot read property of undefined because 
 
 ### functions inside context
 
-Different functions mean different results because the value of this is different and the value of table is different.
+Different functions mean different results because the value of this is different and the value of the table is different.
 
 
 ```
@@ -68,7 +68,7 @@ garagetable.cleantable() //garagetable
 
 
 
-Now put our function inside an object, this will change its context. If we console.log call our function now we get instead of the window object the obj object. 
+Now put our function inside an object, this will change its context. If we console.log call our function now we get instead of the window object the obj object. (chisholm, 2018)
 
 ```
 var obj = {
@@ -124,9 +124,8 @@ console.log(this)
 var myboundfoo = obj.foo.bind(window);
 myboundfoo() // it returns the function foo but with a context of the window object. 
 ```
-
-
+(LearnCode.academy, 2014, 03:15–05:21)
 
 ### Sources
 
-
+LearnJS.org. (z.d.). Function Context - Learn JavaScript - Free Interactive JavaScript Tutorial. Geraadpleegd op 21 juli 2020, van https://www.learn-js.org/en/Function_Context
