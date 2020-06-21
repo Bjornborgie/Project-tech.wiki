@@ -1,6 +1,6 @@
 ## Theory progressive enhancement
 
-The idea about progressive enhancement has been around since 2003, but still, now the term is often be misunderstood. progressive enhancement **doesn’t mean a website has to work without any JavaScript** (Shopify, 2017). Progressive enhancement is a development approach in which you decide what the baseline of support is and you built experience on top of that (Silver, 2018). 
+The idea about progressive enhancement has been around since 2003, but still, now the term is often be misunderstood. (Shopify, 2017). Progressive enhancement is a development approach in which you decide what the baseline of support is and you built experience on top of that (Silver, 2018). 
 
 A good metaphor of progressive enhancement is a cake, the HTML is the structure of the cake itself. HTML would work on any device and browser. CSS is the icing on the cake, it makes the cake look nicer and taste better. JavaScript is the topping and accessories on the cake, it can change the cake his function of a cake, a simple birthday cake can become a wedding cake because of the accessories (Shopify, 2017).
 
