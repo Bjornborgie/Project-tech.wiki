@@ -19,7 +19,7 @@
 * * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki/Progressive-enhancement)
 * * [Hoisting research](https://github.com/Bjornborgie/Project-tech/wiki/Hoisting-research)
 * * [Context](https://github.com/Bjornborgie/Project-tech/wiki/Context)
-
+* * [Scope](https://github.com/Bjornborgie/Project-tech/wiki/Scope)
 * * Code plan
 * * Research Loops
 * * [research higher order functions + map, filter, reduce methods](https://github.com/Bjornborgie/Project-tech/wiki/Higher-order-functions--map,-filter,-reduce-research)
