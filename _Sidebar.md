@@ -14,14 +14,13 @@
 
 
 * **Front-end**
-* * [Closures](https://github.com/Bjornborgie/Project-tech/wiki/Closures)
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
 * * [Assignment-week-2](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-2)
-* * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki/Progressive-enhancement)
+* * [progressive enhancement + code plan ](https://github.com/Bjornborgie/Project-tech/wiki/Progressive-enhancement)
 * * [Hoisting research](https://github.com/Bjornborgie/Project-tech/wiki/Hoisting-research)
 * * [Context](https://github.com/Bjornborgie/Project-tech/wiki/Context)
 * * [Scope](https://github.com/Bjornborgie/Project-tech/wiki/Scope)
-* * Code plan
+* * [Closures](https://github.com/Bjornborgie/Project-tech/wiki/Closures)
 * * [research higher order functions + map, filter, reduce methods](https://github.com/Bjornborgie/Project-tech/wiki/Higher-order-functions--map,-filter,-reduce-research)
 * **Back-end**
 * * [Templating research](https://github.com/Bjornborgie/Project-tech/wiki/Templating-engine-research)
