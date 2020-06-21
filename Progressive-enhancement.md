@@ -32,9 +32,21 @@ With this development strategy, all users can enter your website and make use of
 
 ## Code plan
 
+Before I started to build my application I made a code plan on how to use progressive enhancement in my project. Once I knew which elements I needed it was easier to actually use this strategy in my project. I sketched some important pages I needed for my feature, keeping in mind that the user has to be able to use the application no matter he has JavaScript on or not. 
 
- 
 
+### detail page of another user and it's a match
+There are two important features on the page, the like button, and the slider.
+
+#### like button
+The like button is a submit button, it passes data to the serverside JavaScript. a button is without HTML able to do that. When there is CSS available you can give it a nice color and font. But it becomes really interesting when you have a match. When there is no Javascript available it will lead you to a separate match page rendered by the serverside JavaScript. But when there is JavaScript available you can do a nice page transition so it enriches the experience. Without client-side JavaScript, this feature works fine, the user can still like someone and get matches. But when he has CSS and JavaScript on his experience will be enriched by nice visuals and animations.
+
+#### Slider 
+Without CSS or JavaScript, the slider is an unordered list of images. But when CSS comes available there is a slider made by flexbox and overflow-x. The use can slide through all the images. WitH JavaScript available, he has some buttons where he can click on and can go to the next slide. There are also some dots that indicate which slide you are currently on and by clicking on one of them you go to that specific slide. 
+
+![other-user-detail](https://user-images.githubusercontent.com/63642277/85234449-b60b7480-b40d-11ea-9f4b-02512d52e715.jpg)
+
+![matchplan](https://user-images.githubusercontent.com/63642277/85234761-0c79b280-b410-11ea-9ef0-62f379b4be35.jpg)
 ### Sources
 
 Silver, A. (2018, 25 april). Progressive enhancement explained simply - Adam Silver. Geraadpleegd op 7 mei 2020, van https://medium.com/@adambsilver/progressive-enhancement-explained-simply-32dd1dc9e064
