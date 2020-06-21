@@ -14,7 +14,7 @@
 
 
 * **Front-end**
-[Closures](https://github.com/Bjornborgie/Project-tech/wiki/Closures)
+* * [Closures](https://github.com/Bjornborgie/Project-tech/wiki/Closures)
 * * [Assignment week 1](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-1)
 * * [Assignment-week-2](https://github.com/Bjornborgie/Project-tech/wiki/Assignment-week-2)
 * * [progressive enhancement](https://github.com/Bjornborgie/Project-tech/wiki/Progressive-enhancement)
