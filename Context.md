@@ -128,4 +128,10 @@ myboundfoo() // it returns the function foo but with a context of the window obj
 
 ### Sources
 
+chisholm, K. (2018, 28 februari). What is the difference between scope and context in JavaScript. Geraadpleegd op 20 juli 2020, van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+
+LearnCode.academy. (2014, 25 juli). Javascript Context Tutorial - What makes Javascript Weird...and Awesome Pt5 [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=fjJoX9F_F5g&feature=emb_rel_pause&t=124s
+
 LearnJS.org. (z.d.). Function Context - Learn JavaScript - Free Interactive JavaScript Tutorial. Geraadpleegd op 21 juli 2020, van https://www.learn-js.org/en/Function_Context
+
+MDN. (2020, 2 juni). This. Geraadpleegd op 20 juli 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
