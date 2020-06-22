@@ -47,6 +47,18 @@ Without CSS or JavaScript, the slider is an unordered list of images. But when C
 ![other-user-detail](https://user-images.githubusercontent.com/63642277/85234449-b60b7480-b40d-11ea-9f4b-02512d52e715.jpg)
 
 ![matchplan](https://user-images.githubusercontent.com/63642277/85234761-0c79b280-b410-11ea-9ef0-62f379b4be35.jpg)
+
+#### HTML
+![](https://raw.githubusercontent.com/Bjornborgie/Project-tech/master/foto's-front-end/Screenshot%202020-06-22%20at%2020.51.13.png)
+
+#### HTML +CSS 
+
+![](http://bjornkouw.nl/img/screencapture-localhost-3000-profile-detail-ejs-5ed01724b0abe1e3d280778d-2020-06-22-20_36_56.png)
+
+#### HTML + CSS +JS
+
+![](https://raw.githubusercontent.com/Bjornborgie/Project-tech/master/foto's-front-end/screencapture-localhost-3000-profile-detail-ejs-5ed01724b0abe1e3d280778d-2020-06-22-20_34_31.png)
+
 ### Sources
 
 Silver, A. (2018, 25 april). Progressive enhancement explained simply - Adam Silver. Geraadpleegd op 7 mei 2020, van https://medium.com/@adambsilver/progressive-enhancement-explained-simply-32dd1dc9e064
