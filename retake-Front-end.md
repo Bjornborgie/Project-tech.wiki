@@ -36,7 +36,7 @@ for (let i = 0; i < carouselImages.length - 2; i++) {
             dots[i].classList.add("active");
         }
     }
-};
+}
 
 // Sets first img first not the copy
 root.style.setProperty("--size", - size + "px");
